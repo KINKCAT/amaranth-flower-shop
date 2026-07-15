@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist — Handmade Blossoms</title>
+  <meta name="description" content="Your saved everlasting blooms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <style>.hidden{display:none!important}</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div id="live-region" aria-live="polite" class="sr-only"></div>
+<div id="toast-container"></div>
+<div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo"><span class="logo-wordmark">Handmade Blossoms</span></a>
+    <nav class="header-nav">
+      <a href="shop.html" class="nav-link">Shop</a>
+      <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+      <a href="about.html" class="nav-link">Our Craft</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn search-open-btn" aria-label="Search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" fill="var(--color-primary)" stroke="var(--color-primary)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge" data-wish-count>0</span></a>
+      <button class="header-icon-btn cart-open-btn" aria-label="Cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge" data-cart-count>0</span></button>
+      <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-menu"><div class="mobile-menu-panel" role="dialog"><div class="mobile-menu-header"><a href="index.html" class="logo-wordmark">Handmade Blossoms</a><button class="mobile-menu-close btn-icon" aria-label="Close"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><nav class="mobile-nav"><div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Shop All</a></div><div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div></nav></div></div>
+<div id="search-overlay" role="dialog" aria-hidden="true"><div class="search-overlay-inner"><div class="search-overlay-header"><div class="search-input-wrap"><input class="search-overlay-input" type="search" placeholder="Search..."></div><button class="search-close-btn btn-icon">X</button></div></div></div>
+<div id="cart-drawer" role="dialog" aria-modal="true"><div class="cart-drawer-panel"><div class="cart-drawer-header"><div class="cart-drawer-title">Cart</div><button class="cart-close-btn btn-icon">X</button></div><div class="cart-items"></div><div class="cart-drawer-footer hidden"><a href="checkout.html" class="btn btn-primary btn-full">Checkout</a></div></div></div>
+
+<main id="main-content">
+  <div class="page-header" style="background:var(--color-ivory)">
+    <div class="container">
+      <h1>Your Wishlist</h1>
+      <p style="color:var(--color-taupe)">Save your favourite pieces for later.</p>
+    </div>
+  </div>
+
+  <section class="section" style="min-height:50vh">
+    <div class="container">
+      <div id="wishlist-grid" class="product-grid" style="--cols:4">
+        <!-- Rendered by JS -->
+      </div>
+      <div id="wishlist-empty" class="hidden" style="text-align:center;padding:var(--space-10) 0">
+        <svg width="48" height="48" fill="none" stroke="var(--color-divider)" stroke-width="1" viewBox="0 0 24 24" style="margin:0 auto 16px"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <h2 style="font-family:var(--font-display);font-size:24px;margin-bottom:12px">Your wishlist is empty</h2>
+        <p style="color:var(--color-taupe);margin-bottom:24px">Browse our collections and tap the heart icon to save items here.</p>
+        <a href="shop.html" class="btn btn-primary">Explore Flowers</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div class="footer-trust-line"><span>Handcrafted in India</span><span class="dot"></span><span>Made to Order</span></div>
+      <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/header.js"></script>
+<script src="js/cart-drawer.js"></script>
+<script src="js/search.js"></script>
+<script>
+  function renderWishlistPage() {
+    const grid = document.getElementById('wishlist-grid');
+    const empty = document.getElementById('wishlist-empty');
+    const items = Store.Wishlist.getItems();
+
+    if (items.length === 0) {
+      grid.classList.add('hidden');
+      empty.classList.remove('hidden');
+      return;
+    }
+
+    grid.classList.remove('hidden');
+    empty.classList.add('hidden');
+
+    grid.innerHTML = items.map((p, i) => {
+      const price = Store.Products.formatPrice(p.price);
+      return `
+        <div class="product-card reveal" style="transition-delay:${i*50}ms" data-product-id="${p.id}">
+          <div class="product-card-image">
+            <a href="product.html?id=${p.id}"><img src="${p.image}" alt="${p.name}"></a>
+            <button class="wishlist-btn product-card-wishlist wishlisted" data-wishlist-product-id="${p.id}" aria-label="Remove from wishlist">
+              <svg width="16" height="16" fill="var(--color-primary)" stroke="var(--color-primary)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <button class="btn btn-primary btn-sm quick-add-btn" data-product-id="${p.id}">+ Add</button>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-title"><a href="product.html?id=${p.id}">${p.name}</a></h3>
+            <div class="product-card-price"><span class="price-current">${price}</span></div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    // Reattach listeners
+    grid.querySelectorAll('.wishlist-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.wishlistProductId;
+        Store.Wishlist.toggle(id);
+        renderWishlistPage();
+        document.dispatchEvent(new CustomEvent('wishlist:updated'));
+      });
+    });
+
+    grid.querySelectorAll('.quick-add-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.productId;
+        const p = Store.Products.find(id);
+        if(!p) return;
+        btn.classList.add('loading');
+        Store.Cart.addItem({ id: p.id, name: p.name, price: p.price, image: p.image, variant: 'Single Stem' });
+        setTimeout(() => {
+          btn.classList.remove('loading');
+          toast({ type: 'success', title: 'Added to Bouquet', message: p.name });
+        }, 600);
+      });
+    });
+
+    initScrollReveal();
+  }
+
+  document.addEventListener('DOMContentLoaded', renderWishlistPage);
+</script>
+</body>
+</html>

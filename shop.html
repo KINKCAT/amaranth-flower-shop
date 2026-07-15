@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Flowers — Handmade Blossoms | Everlasting Paper Flowers India</title>
+  <meta name="description" content="Browse our full collection of handcrafted paper flowers — roses, peonies, dahlias, and bespoke bouquets. Filter by flower type, colour, occasion and price.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <style>.hidden{display:none!important}</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Shop All Flowers","description":"Browse handcrafted everlasting paper flowers.","url":"https://handmadeblossoms.in/shop.html"}</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div id="live-region" aria-live="polite" class="sr-only"></div>
+<div id="toast-container"></div>
+<div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+<!-- Announcement bar, header, mobile menu, search, cart — identical to index.html -->
+<div id="announcement-bar" style="background:var(--color-primary);color:var(--color-ivory);text-align:center;padding:10px 20px;position:relative;z-index:101">
+  <span style="font-size:13px;font-weight:500">🌸 Free shipping on orders over ₹1,999 &nbsp;·&nbsp; Ships in 3–5 days</span>
+  <button class="announcement-close" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;color:inherit;cursor:pointer;opacity:.8;padding:8px" aria-label="Dismiss">
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo"><span class="logo-wordmark">Handmade Blossoms</span></a>
+    <nav class="header-nav">
+      <a href="shop.html" class="nav-link active">Shop</a>
+      <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+      <a href="about.html" class="nav-link">Our Craft</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn search-open-btn" aria-label="Open search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge" data-wish-count>0</span></a>
+      <button class="header-icon-btn cart-open-btn" aria-label="Cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge" data-cart-count>0</span></button>
+      <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Minimal mobile menu -->
+<div id="mobile-menu"><div class="mobile-menu-panel" role="dialog"><div class="mobile-menu-header"><a href="index.html" class="logo-wordmark">Handmade Blossoms</a><button class="mobile-menu-close btn-icon" aria-label="Close menu"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><nav class="mobile-nav"><div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Shop All</a></div><div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div><div class="mobile-nav-item"><a href="faq.html" class="mobile-nav-link">FAQ</a></div><div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact</a></div></nav><div class="mobile-menu-footer"><a href="shop.html" class="btn btn-primary btn-full">Shop Now</a></div></div></div>
+
+<!-- Search overlay (shared) -->
+<div id="search-overlay" role="dialog" aria-label="Search" aria-hidden="true"><div class="search-overlay-inner"><div class="search-overlay-header"><div class="search-input-wrap"><span class="search-input-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><input class="search-overlay-input" type="search" placeholder="Search flowers…" aria-label="Search"><button class="search-clear-btn btn-icon" aria-label="Clear"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><button class="search-close-btn btn-icon" aria-label="Close search"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div id="search-default-section"><div class="search-section"><div class="search-section-title">Popular Searches</div><div class="search-tags"><a href="shop.html?q=anniversary" class="search-tag">Anniversary</a><a href="shop.html?cat=Roses" class="search-tag">Roses</a><a href="shop.html?cat=Peonies" class="search-tag">Peonies</a></div></div><div class="search-section"><div class="search-section-title">Recent Searches</div><div class="search-tags" id="search-recent-list"></div></div></div><div id="search-products-section" class="hidden"><div class="search-section-title">Products</div><div class="search-results-list" id="search-results-list"></div></div><div id="search-no-results" class="hidden search-no-results"><h3>No results found</h3><p>Try a different search term.</p><div class="search-suggestions"></div></div></div></div>
+
+<!-- Cart drawer (shared) -->
+<div id="cart-drawer" role="dialog" aria-label="Shopping cart" aria-modal="true"><div class="cart-drawer-panel"><div class="cart-drawer-header"><div class="cart-drawer-title">Your Bouquet <span class="cart-item-count-badge">0</span></div><button class="cart-close-btn btn-icon" aria-label="Close cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="cart-shipping-bar"><div class="cart-shipping-text"></div><div class="progress-bar-track"><div class="progress-bar-fill" style="width:0%"></div></div></div><div class="cart-items"></div><div class="cart-empty hidden"><svg class="cart-empty-illustration" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 100 100"><circle cx="50" cy="35" r="20" stroke-width="1.5"/><path d="M30 55 Q35 45 50 55 Q65 65 70 55" stroke-width="1.5" fill="none"/><path d="M40 12 L50 15 L60 12 L50 5 Z" stroke-width="1" fill="none"/></svg><h3>Your bouquet is empty</h3><p>Start building your everlasting collection.</p><a href="shop.html" class="btn btn-primary btn-sm">Shop Bestsellers</a></div><div class="cart-upsells hidden"><div class="cart-upsell-title">Add a little extra</div><label class="checkbox-group"><input type="checkbox" id="upsell-gift-wrap"><div class="checkbox-label"><strong>Gift Wrapping</strong> +₹5</div></label><label class="checkbox-group"><input type="checkbox" id="upsell-hand-card"><div class="checkbox-label"><strong>Handwritten Note</strong> +₹3</div></label></div><div class="cart-promo"><button class="cart-promo-toggle">Have a promo code?</button><div class="cart-promo-form" id="cart-promo-form"><div class="cart-promo-input-row"><input class="form-control cart-promo-input" type="text" placeholder="Enter code" aria-label="Promo code"><button class="btn btn-secondary btn-sm cart-promo-apply-btn">Apply</button></div><div class="cart-promo-error"></div><div class="cart-promo-success"></div></div></div><div class="cart-drawer-footer hidden"><div class="cart-subtotal"><div><div class="cart-subtotal-label">Subtotal</div><div class="cart-subtotal-note">Shipping calculated at checkout</div></div><div class="cart-subtotal-amount">₹0</div></div><a href="checkout.html" class="btn btn-primary btn-full btn-lg cart-checkout-btn">Checkout</a></div></div></div>
+
+<main id="main-content">
+  <!-- Page header -->
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span>
+        <span class="current" aria-current="page">Shop All</span>
+      </nav>
+      <h1>All Flowers</h1>
+      <p>Every piece handcrafted to order — browse, filter, and find the bloom that speaks to you.</p>
+    </div>
+  </div>
+
+  <!-- Shop layout -->
+  <section id="shop-page">
+    <div class="container">
+      <div class="shop-layout">
+
+        <!-- Filter sidebar (desktop) -->
+        <aside class="filter-sidebar" aria-label="Filters">
+          <div class="filter-sidebar-header">
+            <h3>Filter</h3>
+            <button id="clear-filters-btn" class="filter-clear-btn">Clear all</button>
+          </div>
+
+          <!-- Flower Type -->
+          <div class="filter-section accordion-item">
+            <button class="accordion-trigger" aria-expanded="true" aria-controls="filter-cat-body">Flower Type <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="accordion-body open" id="filter-cat-body"><div class="accordion-inner"><div class="accordion-content">
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="category" data-filter-value="Roses"><span class="filter-option-label">Roses</span><span class="filter-option-count">1</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="category" data-filter-value="Peonies"><span class="filter-option-label">Peonies</span><span class="filter-option-count">1</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="category" data-filter-value="Dahlias"><span class="filter-option-label">Dahlias</span><span class="filter-option-count">1</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="category" data-filter-value="Bouquets"><span class="filter-option-label">Bouquets</span><span class="filter-option-count">1</span></label>
+            </div></div></div>
+          </div>
+
+          <!-- Occasion -->
+          <div class="filter-section accordion-item">
+            <button class="accordion-trigger" aria-expanded="true" aria-controls="filter-occ-body">Occasion <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="accordion-body open" id="filter-occ-body"><div class="accordion-inner"><div class="accordion-content">
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="occasion" data-filter-value="Anniversary"><span class="filter-option-label">Anniversary</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="occasion" data-filter-value="Wedding"><span class="filter-option-label">Wedding</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="occasion" data-filter-value="Birthday"><span class="filter-option-label">Birthday</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="occasion" data-filter-value="Sympathy"><span class="filter-option-label">Sympathy</span></label>
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="occasion" data-filter-value="Just Because"><span class="filter-option-label">Just Because</span></label>
+            </div></div></div>
+          </div>
+
+          <!-- Availability -->
+          <div class="filter-section accordion-item">
+            <button class="accordion-trigger" aria-expanded="true" aria-controls="filter-avail-body">Availability <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+            <div class="accordion-body open" id="filter-avail-body"><div class="accordion-inner"><div class="accordion-content">
+              <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter-type="availability" data-filter-value="inStock"><span class="filter-option-label">In Stock</span></label>
+            </div></div></div>
+          </div>
+        </aside>
+
+        <!-- Main shop area -->
+        <div class="shop-main">
+          <!-- Mobile filter + toolbar -->
+          <div class="shop-toolbar">
+            <div>
+              <button id="mobile-filter-open" class="btn btn-ghost btn-sm mobile-filter-btn" aria-label="Open filters">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+                Filters
+              </button>
+              <span class="shop-count" id="shop-count">Loading…</span>
+            </div>
+            <div class="toolbar-right">
+              <select class="sort-select" id="sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Product grid -->
+          <div class="product-grid" id="product-grid" aria-label="Products">
+            <!-- Skeleton loading -->
+            <div class="skeleton-card"><div class="skeleton-img skeleton"></div><div class="skeleton-body"><div class="skeleton-line skeleton"></div><div class="skeleton-line skeleton w-3-4"></div><div class="skeleton-line skeleton w-1-2"></div></div></div>
+            <div class="skeleton-card"><div class="skeleton-img skeleton"></div><div class="skeleton-body"><div class="skeleton-line skeleton"></div><div class="skeleton-line skeleton w-3-4"></div><div class="skeleton-line skeleton w-1-2"></div></div></div>
+            <div class="skeleton-card"><div class="skeleton-img skeleton"></div><div class="skeleton-body"><div class="skeleton-line skeleton"></div><div class="skeleton-line skeleton w-3-4"></div><div class="skeleton-line skeleton w-1-2"></div></div></div>
+          </div>
+
+          <!-- Load more -->
+          <div class="load-more-wrap" id="load-more-wrap">
+            <div class="load-more-progress"><div class="load-more-progress-fill" id="load-more-progress-fill" style="width:0%"></div></div>
+            <p class="load-more-text" id="load-more-text">Loading…</p>
+            <button class="btn btn-secondary" id="load-more-btn" style="display:none">Load More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile filter drawer -->
+  <div id="filter-drawer"><div class="filter-drawer-panel" role="dialog" aria-label="Filters"><div class="filter-drawer-header"><h3>Filter</h3><button id="mobile-filter-close" class="btn-icon" aria-label="Close filters"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="filter-drawer-body"><p style="color:var(--color-taupe);font-size:14px">Use the desktop sidebar for full filter options.</p></div><div class="filter-drawer-footer"><button id="filter-apply-btn" class="btn btn-primary">Apply Filters</button><button id="clear-filters-btn-mobile" class="btn btn-ghost">Clear All</button></div></div></div>
+</main>
+
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div class="footer-trust-line"><span>Handcrafted in India</span><span class="dot"></span><span>Made to Order</span><span class="dot"></span><span>Secure Checkout</span></div>
+      <div class="payment-icons"><span class="pay-badge">UPI</span><span class="pay-badge">Razorpay</span><span class="pay-badge">Visa</span><span class="pay-badge">Mastercard</span></div>
+    </div>
+    <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/header.js"></script>
+<script src="js/cart-drawer.js"></script>
+<script src="js/search.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

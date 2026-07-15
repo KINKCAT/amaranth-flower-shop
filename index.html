@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handmade Blossoms — Flowers That Never Fade | Luxury Handcrafted Decorative Flowers</title>
+  <meta name="description" content="Hand-sculpted decorative flowers made to last a lifetime. Every petal shaped by hand, every bloom an heirloom. India's finest artisan paper floristry — shop our everlasting bouquets today.">
+  <meta property="og:title" content="Handmade Blossoms — Flowers That Never Fade">
+  <meta property="og:description" content="Everlasting hand-sculpted flowers, made to order from our artisan studio. The perfect gift that lasts a lifetime.">
+  <meta property="og:image" content="images/hero_bouquet.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/cart.css">
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Handmade Blossoms",
+    "url": "https://handmadeblossoms.in",
+    "description": "Luxury handcrafted decorative flowers that last a lifetime.",
+    "logo": "images/hero_bouquet.png",
+    "sameAs": ["https://instagram.com/handmadeblossoms"]
+  }
+  </script>
+  <style>
+    /* Inline critical above-fold styles */
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Screen reader live region -->
+  <div id="live-region" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+
+  <!-- Toast container -->
+  <div id="toast-container" aria-live="assertive" aria-atomic="true"></div>
+
+  <!-- Overlay backdrop -->
+  <div id="overlay-backdrop" class="overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- ════════════════════════════════════════════════════════
+       ANNOUNCEMENT BAR
+       ════════════════════════════════════════════════════════ -->
+  <div id="announcement-bar" role="banner" aria-label="Site announcements">
+    <div class="announcement-messages">
+      <span class="announcement-text">🌸 Free shipping on orders over ₹1,999</span>
+    </div>
+    <button class="announcement-close" aria-label="Dismiss announcement">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       HEADER
+       ════════════════════════════════════════════════════════ -->
+  <header id="site-header" role="banner">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="index.html" class="header-logo" aria-label="Handmade Blossoms — Home">
+        <span class="logo-wordmark">Handmade Blossoms</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="header-nav" aria-label="Main navigation">
+        <div class="nav-item">
+          <a href="shop.html" class="nav-link" aria-haspopup="true" aria-expanded="false">
+            Shop
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <!-- Mega menu -->
+          <div class="mega-menu" role="region" aria-label="Shop categories">
+            <div class="mega-col">
+              <h4>Flower Type</h4>
+              <div class="mega-links">
+                <a href="shop.html?cat=Roses" class="mega-link">Roses</a>
+                <a href="shop.html?cat=Peonies" class="mega-link">Peonies</a>
+                <a href="shop.html?cat=Dahlias" class="mega-link">Dahlias</a>
+                <a href="shop.html?cat=Bouquets" class="mega-link">Bouquets</a>
+                <a href="shop.html" class="mega-link">Shop All</a>
+              </div>
+            </div>
+            <div class="mega-col">
+              <h4>By Occasion</h4>
+              <div class="mega-links">
+                <a href="shop.html?occasion=Anniversary" class="mega-link">Anniversary</a>
+                <a href="shop.html?occasion=Wedding" class="mega-link">Wedding</a>
+                <a href="shop.html?occasion=Birthday" class="mega-link">Birthday</a>
+                <a href="shop.html?occasion=Sympathy" class="mega-link">Sympathy</a>
+                <a href="shop.html?occasion=JustBecause" class="mega-link">Just Because</a>
+              </div>
+            </div>
+            <div class="mega-col">
+              <h4>By Color</h4>
+              <div class="mega-links">
+                <a href="shop.html?color=Burgundy" class="mega-link">Burgundy</a>
+                <a href="shop.html?color=Blush" class="mega-link">Blush Pink</a>
+                <a href="shop.html?color=Ivory" class="mega-link">Ivory</a>
+                <a href="shop.html?color=Sage" class="mega-link">Sage Green</a>
+                <a href="shop.html?color=Mixed" class="mega-link">Mixed</a>
+              </div>
+            </div>
+            <div class="mega-featured">
+              <img src="images/product_signature.png" alt="Signature Bouquet — our bestselling arrangement">
+              <div class="mega-featured-overlay">
+                <span>Bestseller</span>
+                <strong>The Signature Bouquet</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+        <a href="about.html" class="nav-link">Our Craft</a>
+        <a href="journal.html" class="nav-link">Journal</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <button class="header-icon-btn search-open-btn" id="header-search-btn" aria-label="Open search">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist (0 items)">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="icon-badge" data-wish-count aria-live="polite" aria-label="wishlist items">0</span>
+        </a>
+        <button class="header-icon-btn account-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="header-icon-btn cart-open-btn" id="header-cart-btn" aria-label="Open cart (0 items)" aria-expanded="false" aria-controls="cart-drawer">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="icon-badge" data-cart-count aria-live="polite" aria-label="cart items">0</span>
+        </button>
+        <!-- Mobile hamburger -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" aria-hidden="true" data-close-on-escape>
+    <div class="mobile-menu-panel" role="dialog" aria-label="Navigation menu">
+      <div class="mobile-menu-header">
+        <a href="index.html" class="logo-wordmark">Handmade Blossoms</a>
+        <button class="mobile-menu-close btn-icon" aria-label="Close menu">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <div class="mobile-nav-item">
+          <button class="mobile-nav-link" data-submenu="mobile-shop-sub" aria-expanded="false" aria-controls="mobile-shop-sub">
+            Shop
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mobile-submenu" id="mobile-shop-sub">
+            <a href="shop.html">Shop All</a>
+            <a href="shop.html?cat=Roses">Roses</a>
+            <a href="shop.html?cat=Peonies">Peonies</a>
+            <a href="shop.html?cat=Dahlias">Dahlias</a>
+            <a href="shop.html?cat=Bouquets">Bouquets</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item">
+          <button class="mobile-nav-link" data-submenu="mobile-occasion-sub" aria-expanded="false" aria-controls="mobile-occasion-sub">
+            Occasions
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mobile-submenu" id="mobile-occasion-sub">
+            <a href="shop.html?occasion=Anniversary">Anniversary</a>
+            <a href="shop.html?occasion=Wedding">Wedding</a>
+            <a href="shop.html?occasion=Birthday">Birthday</a>
+            <a href="shop.html?occasion=Sympathy">Sympathy</a>
+          </div>
+        </div>
+        <div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div>
+        <div class="mobile-nav-item"><a href="journal.html" class="mobile-nav-link">Journal</a></div>
+        <div class="mobile-nav-item"><a href="faq.html" class="mobile-nav-link">FAQ</a></div>
+        <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact</a></div>
+      </nav>
+      <div class="mobile-menu-footer">
+        <a href="shop.html" class="btn btn-primary btn-full">Shop the Collection</a>
+        <div class="mobile-social-links">
+          <a href="#" aria-label="Instagram">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       SEARCH OVERLAY
+       ════════════════════════════════════════════════════════ -->
+  <div id="search-overlay" role="dialog" aria-label="Search" aria-hidden="true" data-close-on-escape>
+    <div class="search-overlay-inner">
+      <div class="search-overlay-header">
+        <div class="search-input-wrap">
+          <span class="search-input-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input class="search-overlay-input" type="search" placeholder="Search flowers, occasions, colours…" autocomplete="off" aria-label="Search products">
+          <button class="search-clear-btn btn-icon" aria-label="Clear search">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <button class="search-close-btn btn-icon" aria-label="Close search">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Default state: popular + recent -->
+      <div id="search-default-section">
+        <div class="search-section">
+          <div class="search-section-title">Popular Searches</div>
+          <div class="search-tags">
+            <a href="shop.html?q=anniversary" class="search-tag">Anniversary Bouquet</a>
+            <a href="shop.html?q=wedding" class="search-tag">Wedding Flowers</a>
+            <a href="shop.html?cat=Roses" class="search-tag">Roses</a>
+            <a href="shop.html?cat=Peonies" class="search-tag">Peonies</a>
+            <a href="shop.html?color=Blush" class="search-tag">Blush Pink</a>
+            <a href="shop.html?color=Burgundy" class="search-tag">Burgundy</a>
+          </div>
+        </div>
+        <div class="search-section" id="search-recent-section">
+          <div class="search-section-title">Recent Searches</div>
+          <div class="search-tags" id="search-recent-list"></div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div id="search-products-section" class="hidden">
+        <div class="search-section-title">Products</div>
+        <div class="search-results-list" id="search-results-list"></div>
+      </div>
+
+      <!-- No results -->
+      <div id="search-no-results" class="hidden search-no-results">
+        <h3>No results found</h3>
+        <p>Try a different search or explore our popular collections below.</p>
+        <div class="search-suggestions"></div>
+        <div style="margin-top:24px">
+          <a href="contact.html" class="btn btn-secondary btn-sm">Request a Custom Piece</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       CART DRAWER
+       ════════════════════════════════════════════════════════ -->
+  <div id="cart-drawer" role="dialog" aria-label="Shopping cart" aria-modal="true" data-close-on-escape>
+    <div class="cart-drawer-panel">
+      <div class="cart-drawer-header">
+        <div class="cart-drawer-title">
+          Your Bouquet
+          <span class="cart-item-count-badge" aria-live="polite">0</span>
+        </div>
+        <button class="cart-close-btn btn-icon" aria-label="Close cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Free shipping bar -->
+      <div class="cart-shipping-bar" aria-live="polite">
+        <div class="cart-shipping-text"></div>
+        <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="progress-bar-fill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Line items -->
+      <div class="cart-items" aria-label="Cart items"></div>
+
+      <!-- Empty state -->
+      <div class="cart-empty hidden">
+        <svg class="cart-empty-illustration" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="35" r="20" stroke-width="1.5"/>
+          <path d="M30 55 Q35 45 50 55 Q65 65 70 55" stroke-width="1.5" fill="none"/>
+          <path d="M50 35 Q55 28 60 35" stroke-width="1" fill="none"/>
+          <path d="M50 35 Q45 28 40 35" stroke-width="1" fill="none"/>
+          <path d="M50 35 L50 75" stroke-width="1.5"/>
+          <path d="M35 70 L50 75 L65 70" stroke-width="1.5" fill="none"/>
+        </svg>
+        <h3>Your bouquet is empty</h3>
+        <p>Each piece is handcrafted just for you — start building your collection.</p>
+        <a href="shop.html" class="btn btn-primary btn-sm">Shop Bestsellers</a>
+      </div>
+
+      <!-- Upsells / gift options -->
+      <div class="cart-upsells hidden">
+        <div class="cart-upsell-title">Add a little extra</div>
+        <label class="checkbox-group">
+          <input type="checkbox" id="upsell-gift-wrap" aria-describedby="upsell-gift-desc">
+          <div class="checkbox-label">
+            <strong>Premium Gift Wrapping</strong> <span id="upsell-gift-desc" style="color:var(--color-taupe)">+₹5</span>
+            <div style="font-size:12px;color:var(--color-taupe);margin-top:2px">Tissue paper, ribbon, and a handwritten tag</div>
+          </div>
+        </label>
+        <label class="checkbox-group">
+          <input type="checkbox" id="upsell-hand-card" aria-describedby="upsell-card-desc">
+          <div class="checkbox-label">
+            <strong>Handwritten Note Card</strong> <span id="upsell-card-desc" style="color:var(--color-taupe)">+₹3</span>
+            <div style="font-size:12px;color:var(--color-taupe);margin-top:2px">We'll write your personal message in calligraphy</div>
+          </div>
+        </label>
+      </div>
+
+      <!-- Promo code -->
+      <div class="cart-promo">
+        <button class="cart-promo-toggle" aria-expanded="false" aria-controls="cart-promo-form">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+          Have a promo code?
+        </button>
+        <div class="cart-promo-form" id="cart-promo-form">
+          <div class="cart-promo-input-row">
+            <input class="form-control cart-promo-input" type="text" placeholder="Enter code" aria-label="Promo code" autocomplete="off">
+            <button class="btn btn-secondary btn-sm cart-promo-apply-btn">Apply</button>
+          </div>
+          <div class="cart-promo-error" role="alert" aria-live="polite"></div>
+          <div class="cart-promo-success" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="cart-drawer-footer hidden">
+        <div class="cart-subtotal">
+          <div>
+            <div class="cart-subtotal-label">Subtotal</div>
+            <div class="cart-subtotal-note">Shipping & taxes calculated at checkout</div>
+          </div>
+          <div class="cart-subtotal-amount">₹0</div>
+        </div>
+        <a href="checkout.html" class="btn btn-primary btn-full btn-lg cart-checkout-btn">Checkout</a>
+        <a href="shop.html" class="btn btn-ghost btn-sm btn-full" style="text-align:center">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       MAIN CONTENT
+       ════════════════════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── HERO ──────────────────────────────────────────── -->
+    <section id="hero" aria-label="Hero — Flowers That Never Fade">
+      <div class="hero-bg">
+        <img src="images/hero_bouquet.png" alt="A lush handcrafted bouquet of burgundy roses, blush peonies and ivory dahlias on a warm linen backdrop — made to last a lifetime" fetchpriority="high">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          Handcrafted in India · Made to Order
+        </div>
+        <h1 class="hero-heading">
+          Flowers<br>That <em>Never</em><br>Fade
+        </h1>
+        <p class="hero-sub">
+          Each bloom is hand-shaped petal by petal, then hardened to hold its form — and colour — for decades. A gift given once. Kept forever.
+        </p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary btn-lg">Shop the Collection</a>
+          <a href="about.html" class="btn btn-ghost btn-lg">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ── USP STRIP ──────────────────────────────────────── -->
+    <section id="usp-strip" aria-label="Why Handmade Blossoms">
+      <div class="container">
+        <div class="usp-grid">
+          <div class="usp-item reveal">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="usp-title">Hand-Sculpted</div>
+            <div class="usp-text">Every petal shaped individually by our artisans — no moulds, no machines.</div>
+          </div>
+          <div class="usp-item reveal reveal-delay-1">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="usp-title">Lasts Forever</div>
+            <div class="usp-text">Sealed with archival-grade coating. No water, no wilting, no worry.</div>
+          </div>
+          <div class="usp-item reveal reveal-delay-2">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="usp-title">Made to Order</div>
+            <div class="usp-text">Your piece is crafted fresh — not picked from a shelf. Ships in 3–5 days.</div>
+          </div>
+          <div class="usp-item reveal reveal-delay-3">
+            <div class="usp-icon" aria-hidden="true">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="usp-title">Thoughtfully Packed</div>
+            <div class="usp-text">Arrives in a protective gift box — ready to present, or simply display.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SHOP BY CATEGORY ───────────────────────────────── -->
+    <section id="shop-category" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Explore</span>
+          <h2>Find Your Perfect Bloom</h2>
+          <p>Every flower, every occasion — handcrafted to order, built to last a lifetime.</p>
+        </div>
+        <div class="category-tiles">
+          <a href="shop.html?occasion=Anniversary" class="category-tile reveal reveal-delay-1">
+            <img src="images/occasion_anniversary.png" alt="Anniversary flowers — romantic burgundy bouquet with candlelight" loading="lazy">
+            <div class="category-tile-overlay" aria-hidden="true"></div>
+            <div class="category-tile-content">
+              <span class="category-tile-label">Occasion</span>
+              <span class="category-tile-title">By Occasion</span>
+              <span class="category-tile-cta">
+                Shop Now
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="shop.html?cat=Roses" class="category-tile reveal reveal-delay-2">
+            <img src="images/product_rose.png" alt="Shop by flower type — handcrafted paper roses" loading="lazy">
+            <div class="category-tile-overlay" aria-hidden="true"></div>
+            <div class="category-tile-content">
+              <span class="category-tile-label">Collection</span>
+              <span class="category-tile-title">By Flower Type</span>
+              <span class="category-tile-cta">
+                Shop Now
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="shop.html?color=Burgundy" class="category-tile reveal reveal-delay-3">
+            <img src="images/product_peony.png" alt="Shop by colour — blush pink handcrafted flowers" loading="lazy">
+            <div class="category-tile-overlay" aria-hidden="true"></div>
+            <div class="category-tile-content">
+              <span class="category-tile-label">Palette</span>
+              <span class="category-tile-title">By Colour</span>
+              <span class="category-tile-cta">
+                Shop Now
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+          <a href="contact.html" class="category-tile reveal reveal-delay-4">
+            <img src="images/craft_hands.png" alt="Bespoke custom orders — commission a unique handmade piece" loading="lazy">
+            <div class="category-tile-overlay" aria-hidden="true"></div>
+            <div class="category-tile-content">
+              <span class="category-tile-label">Custom</span>
+              <span class="category-tile-title">Bespoke Orders</span>
+              <span class="category-tile-cta">
+                Enquire Now
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BESTSELLERS ────────────────────────────────────── -->
+    <section id="bestsellers" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Most Loved</span>
+          <h2>Our Bestsellers</h2>
+          <p>The pieces our customers return to — and gift again and again.</p>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="carousel-track-outer">
+            <div class="carousel-track" id="bestsellers-track" aria-label="Bestselling products">
+              <!-- Products injected by JS -->
+            </div>
+          </div>
+          <div class="carousel-nav">
+            <button class="carousel-btn" id="bestsellers-prev" aria-label="Previous products">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="carousel-dots" id="bestsellers-dots" role="tablist" aria-label="Carousel pages"></div>
+            <button class="carousel-btn" id="bestsellers-next" aria-label="Next products">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── THE CRAFT ──────────────────────────────────────── -->
+    <section id="the-craft" class="section">
+      <div class="container">
+        <div class="craft-grid reveal-scale">
+          <div class="craft-image-col">
+            <img src="images/craft_hands.png" alt="Artisan hands carefully sculpting a delicate paper flower petal in our studio" loading="lazy">
+            <div class="craft-image-badge" aria-label="Over 200 hours of practice per artisan">
+              <div class="badge-number">4h</div>
+              <div class="badge-text">per single bloom</div>
+            </div>
+          </div>
+          <div class="craft-content-col">
+            <span class="label text-sage">The Craft</span>
+            <h2>Made by Hand.<br>Built to Last.</h2>
+            <p style="color:var(--color-taupe);line-height:1.8">We started on Instagram — each bouquet DM'd, discussed, and dispatched. The same hands still make every piece. What's changed is the packaging, not the process.</p>
+            <div class="craft-steps">
+              <div class="craft-step">
+                <div class="craft-step-num">1</div>
+                <div class="craft-step-text">
+                  <h4>Italian Crepe Paper</h4>
+                  <p>We source archival-grade crepe from Tuscany — the same material florists use for museum-quality displays.</p>
+                </div>
+              </div>
+              <div class="craft-step">
+                <div class="craft-step-num">2</div>
+                <div class="craft-step-text">
+                  <h4>Hand-Shaped, Petal by Petal</h4>
+                  <p>Each petal is cut, stretched, and curved by hand using bone tools — never moulds, never shortcuts.</p>
+                </div>
+              </div>
+              <div class="craft-step">
+                <div class="craft-step-num">3</div>
+                <div class="craft-step-text">
+                  <h4>Sealed for a Lifetime</h4>
+                  <p>Finished with an archival varnish that locks in colour and form. No fading. No wilting. Ever.</p>
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn btn-secondary">Our Full Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SHOP BY OCCASION ───────────────────────────────── -->
+    <section id="shop-occasion" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Every Moment</span>
+          <h2>Shop by Occasion</h2>
+          <p>A piece for every milestone — and for the quiet everyday moments that deserve celebrating too.</p>
+        </div>
+        <div class="occasion-tiles">
+          <a href="shop.html?occasion=Anniversary" class="occasion-tile reveal reveal-delay-1">
+            <img src="images/occasion_anniversary.png" alt="Anniversary flowers — romantic candlelit setting" loading="lazy">
+            <div class="occasion-tile-label">Anniversary</div>
+          </a>
+          <a href="shop.html?occasion=Wedding" class="occasion-tile reveal reveal-delay-2">
+            <img src="images/occasion_wedding.png" alt="Wedding flowers — elegant bridal table arrangement" loading="lazy">
+            <div class="occasion-tile-label">Wedding</div>
+          </a>
+          <a href="shop.html?occasion=Sympathy" class="occasion-tile reveal reveal-delay-3">
+            <img src="images/occasion_sympathy.png" alt="Sympathy flowers — serene ivory and lavender arrangement" loading="lazy">
+            <div class="occasion-tile-label">Sympathy</div>
+          </a>
+          <a href="shop.html" class="occasion-tile reveal reveal-delay-4">
+            <img src="images/ugc_lifestyle1.png" alt="Just because flowers — woman holding a handmade bouquet at home" loading="lazy">
+            <div class="occasion-tile-label">Just Because</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ───────────────────────────────────── -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Real Stories</span>
+          <h2>What Our Customers Say</h2>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="testimonials-track-outer">
+            <div class="testimonials-track" id="testimonials-track">
+
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">"I gave this to my mother on her 60th birthday. She called me crying — in the best way. Three years later it sits in her living room exactly as it arrived. Worth every rupee."</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-avatar" style="background:var(--color-blush-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:18px;color:var(--color-primary)">P</div>
+                  <div>
+                    <div class="testimonial-name">Priya M.</div>
+                    <div class="testimonial-loc">Mumbai, Maharashtra</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">"Ordered the Signature Bouquet for our wedding reception. Twelve tables, zero wilting — even after a 9-hour event. The florist asked where we got them. Honestly, that was the best compliment."</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-avatar" style="background:var(--color-sage-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:18px;color:var(--color-sage)">A</div>
+                  <div>
+                    <div class="testimonial-name">Ananya & Rohan S.</div>
+                    <div class="testimonial-loc">Bengaluru, Karnataka</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">"As a home stylist, I'm ruthless about quality. These are the most convincing decorative flowers I've seen — the texture, the weight, the way light catches the petals. I've recommended them to every client."</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-avatar" style="background:var(--color-primary-10);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:18px;color:var(--color-primary)">S</div>
+                  <div>
+                    <div class="testimonial-name">Shruti K.</div>
+                    <div class="testimonial-loc">Delhi, NCR</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-card">
+                <div class="stars" aria-label="4 out of 5 stars">★★★★★</div>
+                <p class="testimonial-quote">"Arrived in gorgeous packaging — I almost didn't want to open it. The ivory dahlia is on my desk and I genuinely forget it's not real. The team even followed up to check it arrived safely."</p>
+                <div class="testimonial-author">
+                  <div class="testimonial-avatar" style="background:var(--color-sand);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:18px;color:var(--color-taupe)">M</div>
+                  <div>
+                    <div class="testimonial-name">Meera T.</div>
+                    <div class="testimonial-loc">Pune, Maharashtra</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div class="carousel-nav">
+            <button class="carousel-btn" id="testimonials-prev" aria-label="Previous testimonials">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="carousel-dots" id="testimonials-dots" role="tablist" aria-label="Testimonial pages"></div>
+            <button class="carousel-btn" id="testimonials-next" aria-label="Next testimonials">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── INSTAGRAM UGC ──────────────────────────────────── -->
+    <section id="instagram-ugc" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">@handmadeblossoms</span>
+          <h2>As Seen in Real Homes</h2>
+          <p>Our flowers live in living rooms, on wedding tables, and on mantelpieces across India.</p>
+        </div>
+        <div class="instagram-grid">
+          <a href="#" class="instagram-tile reveal reveal-delay-1" aria-label="Instagram post — bouquet in a home setting">
+            <img src="images/ugc_lifestyle1.png" alt="Customer holding a handmade paper flower bouquet in her living room" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-2" aria-label="Instagram post — wedding arrangement">
+            <img src="images/occasion_wedding.png" alt="Wedding table with handmade paper flower centrepieces" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-3" aria-label="Instagram post — rose close-up">
+            <img src="images/product_rose.png" alt="Close up of a handcrafted burgundy paper rose" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-4" aria-label="Instagram post — anniversary gift">
+            <img src="images/occasion_anniversary.png" alt="Anniversary gift with burgundy paper flower bouquet and candles" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-1" aria-label="Instagram post — peony detail">
+            <img src="images/product_peony.png" alt="Detailed view of a handcrafted blush paper peony" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-2" aria-label="Instagram post — signature bouquet">
+            <img src="images/product_signature.png" alt="The signature bouquet in a ceramic vase on a wooden table" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-3" aria-label="Instagram post — craft process">
+            <img src="images/craft_hands.png" alt="Artisan hands shaping a paper flower petal in the studio" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+          <a href="#" class="instagram-tile reveal reveal-delay-4" aria-label="Instagram post — dahlia product">
+            <img src="images/product_dahlia.png" alt="Ivory paper dahlia product shot on a sand background" loading="lazy">
+            <div class="instagram-tile-overlay">
+              <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+          </a>
+        </div>
+        <div class="instagram-cta-wrap reveal">
+          <a href="https://instagram.com/handmadeblossoms" target="_blank" rel="noopener" class="btn btn-secondary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Follow @handmadeblossoms
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── GUARANTEE BAND ─────────────────────────────────── -->
+    <section id="guarantee-band" aria-label="Our guarantees">
+      <div class="container">
+        <div class="guarantee-inner">
+          <div class="guarantee-item reveal">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            <div class="guarantee-item-text">
+              <div class="guarantee-item-title">Arrives Safely, Guaranteed</div>
+              <div class="guarantee-item-sub">Damaged in transit? We'll remake and reship, free.</div>
+            </div>
+          </div>
+          <div class="guarantee-item reveal reveal-delay-1">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div class="guarantee-item-text">
+              <div class="guarantee-item-title">Lifetime Quality Promise</div>
+              <div class="guarantee-item-sub">Every piece is built to outlast any occasion.</div>
+            </div>
+          </div>
+          <div class="guarantee-item reveal reveal-delay-2">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 3h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+            <div class="guarantee-item-text">
+              <div class="guarantee-item-title">Free Shipping Over ₹1,999</div>
+              <div class="guarantee-item-sub">Standard delivery across India. Express available.</div>
+            </div>
+          </div>
+          <div class="guarantee-item reveal reveal-delay-3">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            <div class="guarantee-item-text">
+              <div class="guarantee-item-title">Sustainably Made</div>
+              <div class="guarantee-item-sub">No water, no pesticides, zero floral waste.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── NEWSLETTER ─────────────────────────────────────── -->
+    <section id="home-newsletter" class="section">
+      <div class="container">
+        <div class="newsletter-inner reveal-scale">
+          <div class="newsletter-offer">10% Off Your First Order</div>
+          <h2>Bloom in Your Inbox</h2>
+          <p>Be the first to know about new collections, care guides, and the occasional behind-the-scenes look at our studio.</p>
+          <form class="newsletter-form" id="home-newsletter-form" novalidate>
+            <input class="form-control" type="email" name="email" placeholder="your@email.com" autocomplete="email" required aria-label="Email address" aria-required="true">
+            <button type="submit" class="btn btn-primary">Get 10% Off</button>
+          </form>
+          <p class="newsletter-privacy">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer id="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-newsletter">
+        <div class="footer-newsletter-copy">
+          <h3>Stories from the Studio</h3>
+          <p>Care guides, gifting ideas, and the occasional look inside our workshop — delivered to your inbox, never your spam folder.</p>
+        </div>
+        <div class="footer-newsletter-form">
+          <div class="input-row">
+            <input class="form-control" type="email" placeholder="your@email.com" aria-label="Email for newsletter">
+            <button class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="footer-newsletter-privacy">By subscribing you agree to our <a href="#" style="color:rgba(250,245,236,0.5);text-decoration:underline">Privacy Policy</a>.</p>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <nav class="footer-links" aria-label="Shop navigation">
+            <a href="shop.html" class="footer-link">All Flowers</a>
+            <a href="shop.html?cat=Roses" class="footer-link">Roses</a>
+            <a href="shop.html?cat=Peonies" class="footer-link">Peonies</a>
+            <a href="shop.html?cat=Bouquets" class="footer-link">Bouquets</a>
+            <a href="shop.html?occasion=Wedding" class="footer-link">Wedding</a>
+            <a href="contact.html" class="footer-link">Custom Orders</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <nav class="footer-links" aria-label="Company navigation">
+            <a href="about.html" class="footer-link">Our Craft</a>
+            <a href="about.html#sustainability" class="footer-link">Sustainability</a>
+            <a href="journal.html" class="footer-link">Journal</a>
+            <a href="#" class="footer-link">Wholesale</a>
+            <a href="#" class="footer-link">Careers</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <nav class="footer-links" aria-label="Support navigation">
+            <a href="faq.html" class="footer-link">FAQ</a>
+            <a href="faq.html#shipping" class="footer-link">Shipping Info</a>
+            <a href="faq.html#returns" class="footer-link">Returns</a>
+            <a href="#" class="footer-link">Track My Order</a>
+            <a href="contact.html" class="footer-link">Contact Us</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <nav class="footer-links" aria-label="Legal navigation">
+            <a href="#" class="footer-link">Privacy Policy</a>
+            <a href="#" class="footer-link">Terms of Service</a>
+            <a href="#" class="footer-link">Cookie Policy</a>
+          </nav>
+          <div class="footer-social" style="margin-top:24px">
+            <a href="https://instagram.com/handmadeblossoms" target="_blank" rel="noopener" class="social-icon instagram" aria-label="Instagram — @handmadeblossoms">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Pinterest">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.76 1.24-5.24 1.24-5.24s-.32-.63-.32-1.57c0-1.47.85-2.57 1.91-2.57.9 0 1.34.67 1.34 1.49 0 .91-.58 2.27-.88 3.53-.25 1.06.53 1.92 1.57 1.92 1.88 0 3.14-2.4 3.14-5.24 0-2.16-1.46-3.77-4.1-3.77-2.98 0-4.83 2.23-4.83 4.7 0 .85.25 1.44.64 1.9.18.22.21.3.14.55-.04.18-.15.61-.19.78-.06.25-.25.34-.46.25-1.29-.53-1.9-1.95-1.9-3.54 0-2.62 2.2-5.77 6.57-5.77 3.53 0 5.85 2.56 5.85 5.3 0 3.63-2.01 6.35-4.97 6.35-1 0-1.93-.54-2.25-1.14l-.63 2.43c-.23.87-.84 1.95-1.25 2.61.94.29 1.93.45 2.96.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-trust-line">
+          <span>Handcrafted in India</span>
+          <span class="dot"></span>
+          <span>Made to Order</span>
+          <span class="dot"></span>
+          <span>Secure Checkout</span>
+        </div>
+        <div class="payment-icons" aria-label="Accepted payment methods">
+          <span class="pay-badge">UPI</span>
+          <span class="pay-badge">Razorpay</span>
+          <span class="pay-badge">Visa</span>
+          <span class="pay-badge">Mastercard</span>
+          <span class="pay-badge">RuPay</span>
+          <span class="pay-badge">NetBanking</span>
+        </div>
+      </div>
+      <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════
+       SCRIPTS
+       ════════════════════════════════════════════════════════ -->
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/cart-drawer.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

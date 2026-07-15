@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions — Handmade Blossoms</title>
+  <meta name="description" content="Have questions about our handcrafted paper flowers, shipping across India, or custom orders? Find all your answers here.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <style>
+    .hidden{display:none!important}
+    .faq-container { max-width: 800px; margin: 0 auto; padding-block: var(--space-8); }
+    .faq-category-title { font-family: var(--font-display); font-size: 24px; color: var(--color-charcoal); margin: var(--space-8) 0 var(--space-4); padding-bottom: var(--space-2); border-bottom: 1px solid var(--color-divider); }
+    .faq-category-title:first-child { margin-top: 0; }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div id="live-region" aria-live="polite" class="sr-only"></div>
+<div id="toast-container"></div>
+<div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+<!-- Header (Shared) -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo"><span class="logo-wordmark">Handmade Blossoms</span></a>
+    <nav class="header-nav">
+      <a href="shop.html" class="nav-link">Shop</a>
+      <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+      <a href="about.html" class="nav-link">Our Craft</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn search-open-btn" aria-label="Search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge" data-wish-count>0</span></a>
+      <button class="header-icon-btn cart-open-btn" aria-label="Cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge" data-cart-count>0</span></button>
+      <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu & Search overlay & Cart drawer (hidden for brevity in demo, assuming standard inclusion) -->
+<div id="mobile-menu"><div class="mobile-menu-panel" role="dialog"><div class="mobile-menu-header"><a href="index.html" class="logo-wordmark">Handmade Blossoms</a><button class="mobile-menu-close btn-icon" aria-label="Close"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><nav class="mobile-nav"><div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Shop All</a></div><div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div><div class="mobile-nav-item"><a href="faq.html" class="mobile-nav-link active">FAQ</a></div><div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact</a></div></nav></div></div>
+<div id="search-overlay" role="dialog" aria-label="Search" aria-hidden="true"><div class="search-overlay-inner"><div class="search-overlay-header"><div class="search-input-wrap"><span class="search-input-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><input class="search-overlay-input" type="search" placeholder="Search flowers…" aria-label="Search"><button class="search-clear-btn btn-icon" aria-label="Clear"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><button class="search-close-btn btn-icon" aria-label="Close"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div id="search-default-section"><div class="search-section"><div class="search-section-title">Popular</div><div class="search-tags"><a href="shop.html?q=anniversary" class="search-tag">Anniversary</a></div></div></div><div id="search-products-section" class="hidden"><div class="search-section-title">Products</div><div class="search-results-list" id="search-results-list"></div></div></div></div>
+<div id="cart-drawer" role="dialog" aria-label="Shopping cart" aria-modal="true"><div class="cart-drawer-panel"><div class="cart-drawer-header"><div class="cart-drawer-title">Your Bouquet <span class="cart-item-count-badge">0</span></div><button class="cart-close-btn btn-icon" aria-label="Close cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="cart-items"></div><div class="cart-empty hidden"><h3>Your bouquet is empty</h3></div><div class="cart-drawer-footer hidden"><div class="cart-subtotal"><div>Subtotal</div><div class="cart-subtotal-amount">₹0</div></div><a href="checkout.html" class="btn btn-primary btn-full btn-lg cart-checkout-btn">Checkout</a></div></div></div>
+
+<main id="main-content">
+  <div class="page-header" style="background:var(--color-sand)">
+    <div class="container" style="text-align:center">
+      <h1>Frequently Asked Questions</h1>
+      <p style="margin:var(--space-3) auto 0;max-width:600px;color:var(--color-taupe)">Everything you need to know about our craft, shipping, and caring for your everlasting blooms.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="faq-container">
+
+      <h2 class="faq-category-title" id="product-care">Product & Care</h2>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq1">What are the flowers made of? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq1"><div class="accordion-inner"><div class="accordion-content">
+          We use 180-gram archival-grade Italian crepe paper. It's heavily grained, which allows our artisans to stretch and curve the paper into highly realistic, organic shapes that hold their form.
+        </div></div></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq2">How long do they last? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq2"><div class="accordion-inner"><div class="accordion-content">
+          With proper care, a lifetime. We seal every flower with a UV-resistant archival varnish that protects the dye from fading and provides a slight barrier against humidity.
+        </div></div></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq3">How do I clean them? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq3"><div class="accordion-inner"><div class="accordion-content">
+          A light dusting with a soft, dry makeup brush or a gentle pass with a hairdryer on the cool, low setting is all they need. <strong>Do not use water or damp cloths.</strong>
+        </div></div></div>
+      </div>
+
+      <h2 class="faq-category-title" id="shipping">Shipping & Delivery</h2>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq4">Where do you ship? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq4"><div class="accordion-inner"><div class="accordion-content">
+          We currently ship everywhere within India using secure, tracked courier services (Blue Dart, Delhivery, or India Post depending on your pin code). We do not offer international shipping at this time.
+        </div></div></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq5">How long will my order take? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq5"><div class="accordion-inner"><div class="accordion-content">
+          Because every piece is made to order by hand, please allow 3–5 working days for production. Once dispatched, standard shipping takes 5–7 days, while express takes 1–2 days.
+        </div></div></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq6">Will they get crushed in transit? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq6"><div class="accordion-inner"><div class="accordion-content">
+          No. We have engineered custom packaging that anchors the stems securely to the base of the box, ensuring the petals never touch the sides. If your order does arrive damaged due to rough courier handling, we will replace it free of charge.
+        </div></div></div>
+      </div>
+
+      <h2 class="faq-category-title" id="orders">Orders & Custom Work</h2>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq7">Do you accept returns? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq7"><div class="accordion-inner"><div class="accordion-content">
+          As every flower is crafted specifically for your order, we do not accept returns for change of mind. However, if there is a defect or damage in transit, please contact us within 48 hours of delivery with photos, and we will make it right.
+        </div></div></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false" aria-controls="faq8">Can I request a custom bouquet? <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body" id="faq8"><div class="accordion-inner"><div class="accordion-content">
+          Yes! We love doing custom work for weddings, anniversaries, or specific home decor palettes. Custom commissions have a 2–3 week lead time. Please reach out via our <a href="contact.html" style="color:var(--color-primary);text-decoration:underline">Contact page</a> to start the process.
+        </div></div></div>
+      </div>
+
+    </div>
+
+    <!-- Contact CTA -->
+    <div style="text-align:center;padding-block:var(--space-6);margin-bottom:var(--space-8);background:var(--color-sand);border-radius:var(--radius-lg)">
+      <h3 style="margin-bottom:var(--space-2)">Still have questions?</h3>
+      <p style="color:var(--color-taupe);margin-bottom:var(--space-4)">We're here to help.</p>
+      <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+    </div>
+  </div>
+</main>
+
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div class="footer-trust-line"><span>Handcrafted in India</span><span class="dot"></span><span>Made to Order</span></div>
+      <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/header.js"></script>
+<script src="js/cart-drawer.js"></script>
+<script src="js/search.js"></script>
+<script>
+  // Simple accordion logic for FAQ page if utils.js accordion needs manual init
+  document.querySelectorAll('.accordion-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !isExpanded);
+      const body = document.getElementById(btn.getAttribute('aria-controls'));
+      if(body) body.classList.toggle('open', !isExpanded);
+    });
+  });
+</script>
+</body>
+</html>

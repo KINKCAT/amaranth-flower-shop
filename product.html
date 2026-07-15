@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — Handmade Blossoms</title>
+  <meta name="description" content="Hand-sculpted everlasting paper flower — individually crafted, sealed to hold its form and colour for decades.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/product.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <style>.hidden{display:none!important}</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div id="live-region" aria-live="polite" class="sr-only"></div>
+<div id="toast-container"></div>
+<div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+<!-- Announcement bar -->
+<div id="announcement-bar" style="background:var(--color-primary);color:var(--color-ivory);text-align:center;padding:10px 20px;position:relative;z-index:101">
+  <span style="font-size:13px;font-weight:500">🌸 Free shipping on orders over ₹1,999 &nbsp;·&nbsp; Ships in 3–5 days</span>
+  <button class="announcement-close" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;color:inherit;cursor:pointer;padding:8px" aria-label="Dismiss">
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- Header -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo"><span class="logo-wordmark">Handmade Blossoms</span></a>
+    <nav class="header-nav">
+      <a href="shop.html" class="nav-link">Shop</a>
+      <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+      <a href="about.html" class="nav-link">Our Craft</a>
+      <a href="journal.html" class="nav-link">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn search-open-btn" aria-label="Search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge" data-wish-count>0</span></a>
+      <button class="header-icon-btn cart-open-btn" aria-label="Cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge" data-cart-count>0</span></button>
+      <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobile-menu"><div class="mobile-menu-panel" role="dialog"><div class="mobile-menu-header"><a href="index.html" class="logo-wordmark">Handmade Blossoms</a><button class="mobile-menu-close btn-icon" aria-label="Close"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><nav class="mobile-nav"><div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Shop All</a></div><div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div><div class="mobile-nav-item"><a href="faq.html" class="mobile-nav-link">FAQ</a></div><div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact</a></div></nav><div class="mobile-menu-footer"><a href="shop.html" class="btn btn-primary btn-full">Shop Now</a></div></div></div>
+
+<!-- Search overlay -->
+<div id="search-overlay" role="dialog" aria-label="Search" aria-hidden="true"><div class="search-overlay-inner"><div class="search-overlay-header"><div class="search-input-wrap"><span class="search-input-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span><input class="search-overlay-input" type="search" placeholder="Search flowers…" aria-label="Search"><button class="search-clear-btn btn-icon" aria-label="Clear"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><button class="search-close-btn btn-icon" aria-label="Close"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div id="search-default-section"><div class="search-section"><div class="search-section-title">Popular</div><div class="search-tags"><a href="shop.html?q=anniversary" class="search-tag">Anniversary</a><a href="shop.html?cat=Roses" class="search-tag">Roses</a></div></div><div class="search-section"><div class="search-section-title">Recent</div><div class="search-tags" id="search-recent-list"></div></div></div><div id="search-products-section" class="hidden"><div class="search-section-title">Products</div><div class="search-results-list" id="search-results-list"></div></div><div id="search-no-results" class="hidden search-no-results"><h3>No results found</h3><div class="search-suggestions"></div></div></div></div>
+
+<!-- Cart drawer -->
+<div id="cart-drawer" role="dialog" aria-label="Shopping cart" aria-modal="true"><div class="cart-drawer-panel"><div class="cart-drawer-header"><div class="cart-drawer-title">Your Bouquet <span class="cart-item-count-badge">0</span></div><button class="cart-close-btn btn-icon" aria-label="Close cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="cart-shipping-bar"><div class="cart-shipping-text"></div><div class="progress-bar-track"><div class="progress-bar-fill" style="width:0%"></div></div></div><div class="cart-items"></div><div class="cart-empty hidden"><svg class="cart-empty-illustration" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 100 100"><circle cx="50" cy="35" r="20" stroke-width="1.5"/></svg><h3>Your bouquet is empty</h3><p>Start building your everlasting collection.</p><a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a></div><div class="cart-upsells hidden"><div class="cart-upsell-title">Add a little extra</div><label class="checkbox-group"><input type="checkbox" id="upsell-gift-wrap"><div class="checkbox-label"><strong>Gift Wrapping</strong> +₹5</div></label><label class="checkbox-group"><input type="checkbox" id="upsell-hand-card"><div class="checkbox-label"><strong>Handwritten Note</strong> +₹3</div></label></div><div class="cart-promo"><button class="cart-promo-toggle">Have a promo code?</button><div class="cart-promo-form" id="cart-promo-form"><div class="cart-promo-input-row"><input class="form-control cart-promo-input" type="text" placeholder="Enter code" aria-label="Promo code"><button class="btn btn-secondary btn-sm cart-promo-apply-btn">Apply</button></div><div class="cart-promo-error"></div><div class="cart-promo-success"></div></div></div><div class="cart-drawer-footer hidden"><div class="cart-subtotal"><div><div class="cart-subtotal-label">Subtotal</div><div class="cart-subtotal-note">Shipping calculated at checkout</div></div><div class="cart-subtotal-amount">₹0</div></div><a href="checkout.html" class="btn btn-primary btn-full btn-lg cart-checkout-btn">Checkout</a></div></div></div>
+
+<main id="main-content">
+  <div class="pdp-container">
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb" style="padding-top:var(--space-5);margin-bottom:var(--space-5)">
+      <a href="index.html">Home</a><span class="sep" aria-hidden="true">›</span>
+      <a href="shop.html">Shop</a><span class="sep" aria-hidden="true">›</span>
+      <span class="current" id="breadcrumb-product" aria-current="page">Product</span>
+    </nav>
+
+    <section id="pdp">
+      <div class="pdp-main">
+
+        <!-- Gallery -->
+        <div class="pdp-gallery">
+          <!-- Desktop gallery -->
+          <div class="gallery-main" id="gallery-main-wrap" aria-label="Product image">
+            <img id="gallery-main-img" src="images/product_rose.png" alt="Product main image" style="transition:opacity 0.2s ease">
+            <div class="gallery-zoom-hint">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              Hover to zoom
+            </div>
+          </div>
+          <div class="gallery-thumbs" role="list" aria-label="Product image thumbnails">
+            <div class="gallery-thumb active" role="listitem">
+              <img src="images/product_rose.png" alt="Product view 1">
+            </div>
+            <div class="gallery-thumb" role="listitem">
+              <img src="images/craft_hands.png" alt="Craft detail view">
+            </div>
+            <div class="gallery-thumb" role="listitem">
+              <img src="images/ugc_lifestyle1.png" alt="Lifestyle view">
+            </div>
+          </div>
+
+          <!-- Mobile swipe gallery -->
+          <div class="gallery-mobile-carousel">
+            <div class="gallery-carousel-track" role="list" aria-label="Product images">
+              <div class="gallery-carousel-slide" role="listitem"><img src="images/product_rose.png" alt="Product view 1" loading="eager"></div>
+              <div class="gallery-carousel-slide" role="listitem"><img src="images/craft_hands.png" alt="Craft detail" loading="lazy"></div>
+              <div class="gallery-carousel-slide" role="listitem"><img src="images/ugc_lifestyle1.png" alt="Lifestyle" loading="lazy"></div>
+            </div>
+            <div class="gallery-dots" role="tablist" aria-label="Image slides">
+              <button class="gallery-dot active" aria-label="Slide 1"></button>
+              <button class="gallery-dot" aria-label="Slide 2"></button>
+              <button class="gallery-dot" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info panel -->
+        <div class="pdp-info">
+          <div class="pdp-category">
+            <a id="pdp-cat-link" href="shop.html">Roses</a>
+            <span style="color:var(--color-divider)">·</span>
+            <span style="font-size:var(--text-xs);color:var(--color-sage);font-weight:600">✓ In Stock</span>
+          </div>
+
+          <h1 class="pdp-title" id="pdp-title">Eternal Bordeaux Rose</h1>
+
+          <div class="pdp-rating-row">
+            <div class="stars" aria-label="4.9 stars">★★★★★</div>
+            <a href="#pdp-reviews" id="pdp-rating-count">(124 reviews)</a>
+          </div>
+
+          <!-- Scarcity -->
+          <div class="pdp-scarcity">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <p>Only 4 left — currently in 7 wishlists</p>
+          </div>
+
+          <div class="pdp-price-row">
+            <div class="pdp-price" id="pdp-price">₹2,499</div>
+            <div class="pdp-price-original" id="pdp-price-original"></div>
+          </div>
+
+          <p class="pdp-description" id="pdp-description">
+            Hand-shaped petal by petal from archival-grade Italian crepe paper, then sealed to hold its form — and colour — for decades. Each bloom takes four hours to make and is signed by the artisan who made it.
+          </p>
+
+          <!-- Colour -->
+          <div class="pdp-variants" style="margin-bottom:var(--space-5)">
+            <label>Colour: <span id="color-selected-label">Burgundy</span></label>
+            <div class="swatch-grid" id="color-swatches"></div>
+          </div>
+
+          <!-- Size -->
+          <div class="pdp-variants" style="margin-bottom:var(--space-5)">
+            <label>Size</label>
+            <div class="swatch-grid" id="size-swatches"></div>
+          </div>
+
+          <!-- Add to cart row -->
+          <div class="pdp-add-row">
+            <div class="qty-stepper" role="group" aria-label="Quantity">
+              <button class="qty-btn" id="pdp-qty-dec" aria-label="Decrease quantity" disabled>−</button>
+              <input class="qty-input" id="pdp-qty" type="number" value="1" min="1" max="99" aria-label="Quantity" readonly>
+              <button class="qty-btn" id="pdp-qty-inc" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn btn-primary btn-lg pdp-add-btn" id="pdp-add-btn">
+              Add to Bouquet
+            </button>
+            <button class="pdp-wishlist-btn" id="pdp-wishlist-btn" aria-label="Add to wishlist" aria-pressed="false">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+
+          <!-- Micro trust -->
+          <div class="pdp-micro-trust">
+            <div class="pdp-trust-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              <span><strong>Arrives safely, guaranteed</strong> — damaged in transit? We remake and reship free.</span>
+            </div>
+            <div class="pdp-trust-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span><strong>Ships in 3–5 working days</strong> — handcrafted fresh for each order.</span>
+            </div>
+            <div class="pdp-trust-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M1 3h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              <span><strong>Free shipping</strong> on orders over ₹1,999.</span>
+            </div>
+          </div>
+
+          <!-- Accordions -->
+          <div class="pdp-accordions">
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-details">
+                Materials & Care
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body" id="acc-details"><div class="accordion-inner"><div class="accordion-content">
+                <p>Made from archival-grade Italian crepe paper (180g), hand-dyed with non-toxic pigments, and finished with a UV-resistant archival varnish. The stem is wrapped in floral tape over a gauge-18 wire armature.</p>
+                <p style="margin-top:12px"><strong>Care:</strong> Keep away from direct sunlight and humidity. Wipe gently with a dry cloth if needed. Do not submerge in water.</p>
+              </div></div></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-shipping">
+                Shipping & Returns
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body" id="acc-shipping"><div class="accordion-inner"><div class="accordion-content">
+                <p>Each piece is handcrafted to order and ships within <strong>3–5 working days</strong>. Tracked shipping across India. Express (1–2 day) available at checkout.</p>
+                <p style="margin-top:12px">Because every piece is made specifically for you, we do not accept returns unless the item arrives damaged. In that case, we'll remake and reship at no cost.</p>
+              </div></div></div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-custom">
+                Custom & Wholesale
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="accordion-body" id="acc-custom"><div class="accordion-inner"><div class="accordion-content">
+                <p>Want a specific colour, size, or flower type not listed? We take <a href="contact.html" style="color:var(--color-primary);text-decoration:underline">custom commissions</a> with a 2–3 week lead time. Wholesale pricing is available for orders of 12+ pieces.</p>
+              </div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reviews section -->
+      <section id="pdp-reviews">
+        <div class="reviews-header">
+          <div>
+            <h2 style="margin-bottom:var(--space-4)">Customer Reviews</h2>
+            <div class="reviews-aggregate">
+              <div class="aggregate-score" aria-label="4.9 out of 5">4.9</div>
+              <div class="aggregate-details">
+                <div class="stars" style="font-size:20px" aria-hidden="true">★★★★★</div>
+                <div class="aggregate-count">Based on 124 reviews</div>
+                <div class="rating-bars">
+                  <div class="rating-bar-row"><span>5★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:89%"></div></div><span>89%</span></div>
+                  <div class="rating-bar-row"><span>4★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:8%"></div></div><span>8%</span></div>
+                  <div class="rating-bar-row"><span>3★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:2%"></div></div><span>2%</span></div>
+                  <div class="rating-bar-row"><span>2★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span>1%</span></div>
+                  <div class="rating-bar-row"><span>1★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%"></div></div><span>0%</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-secondary">Write a Review</a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card" style="background:var(--color-white);border:1px solid var(--color-divider);border-radius:var(--radius-md);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-3)">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p style="font-family:var(--font-display);font-style:italic;font-size:17px;line-height:1.55">"I've gifted these three times now. Every single recipient cried. In a good way. These are not decorative — they're heirlooms."</p>
+            <div style="display:flex;align-items:center;gap:12px;margin-top:4px;padding-top:12px;border-top:1px solid var(--color-divider)">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--color-blush-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);color:var(--color-primary)">P</div>
+              <div>
+                <div style="font-weight:600;font-size:14px">Priya M.</div>
+                <div style="font-size:12px;color:var(--color-taupe)">Mumbai · Verified Purchase</div>
+              </div>
+            </div>
+          </article>
+          <article class="review-card" style="background:var(--color-white);border:1px solid var(--color-divider);border-radius:var(--radius-md);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-3)">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p style="font-family:var(--font-display);font-style:italic;font-size:17px;line-height:1.55">"The packaging alone was worth the price. The flower itself sits on my desk three years later looking exactly as it arrived. Incredible."</p>
+            <div style="display:flex;align-items:center;gap:12px;margin-top:4px;padding-top:12px;border-top:1px solid var(--color-divider)">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--color-sage-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);color:var(--color-sage)">R</div>
+              <div>
+                <div style="font-weight:600;font-size:14px">Rohit K.</div>
+                <div style="font-size:12px;color:var(--color-taupe)">Bengaluru · Verified Purchase</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Cross-sell -->
+      <section id="pdp-cross-sell">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-6)">
+          <h2>You Might Also Love</h2>
+          <a href="shop.html" class="btn btn-ghost btn-sm">View All</a>
+        </div>
+        <div style="display:flex;gap:var(--space-5);overflow-x:auto;scrollbar-width:none;padding-bottom:4px" id="cross-sell-track"></div>
+      </section>
+    </section>
+  </div>
+</main>
+
+<!-- Sticky mobile add-to-cart bar -->
+<div id="pdp-sticky-bar" role="complementary" aria-label="Quick add to cart">
+  <div class="sticky-bar-info">
+    <div class="sticky-bar-title" id="pdp-sticky-title">Eternal Bordeaux Rose</div>
+    <div class="sticky-bar-price" id="pdp-sticky-price">₹2,499</div>
+  </div>
+  <button class="btn btn-primary" id="pdp-sticky-add-btn">Add to Bouquet</button>
+</div>
+
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div class="footer-trust-line"><span>Handcrafted in India</span><span class="dot"></span><span>Made to Order</span></div>
+      <div class="payment-icons"><span class="pay-badge">UPI</span><span class="pay-badge">Razorpay</span><span class="pay-badge">Visa</span><span class="pay-badge">Mastercard</span></div>
+    </div>
+    <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/header.js"></script>
+<script src="js/cart-drawer.js"></script>
+<script src="js/search.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>

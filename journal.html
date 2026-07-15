@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal — Handmade Blossoms</title>
+  <meta name="description" content="Stories from the studio, care guides, and deep dives into the craft of Italian crepe paper floristry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <style>
+    .hidden{display:none!important}
+    .journal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--space-6); padding-block: var(--space-8); }
+    .journal-card { display: flex; flex-direction: column; gap: var(--space-3); }
+    .journal-card-img-wrap { position: relative; aspect-ratio: 4/3; overflow: hidden; border-radius: var(--radius); background: var(--color-divider); }
+    .journal-card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .journal-card:hover .journal-card-img-wrap img { transform: scale(1.03); }
+    .journal-meta { display: flex; gap: 12px; font-size: 12px; font-weight: 500; color: var(--color-taupe); text-transform: uppercase; letter-spacing: 0.05em; }
+    .journal-title { font-family: var(--font-display); font-size: 22px; line-height: 1.2; color: var(--color-charcoal); }
+    .journal-title a { text-decoration: none; color: inherit; }
+    .journal-title a:hover { color: var(--color-primary); }
+    .journal-excerpt { font-size: 15px; color: var(--color-taupe); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+    /* Featured post */
+    .journal-featured { display: grid; grid-template-columns: 3fr 2fr; gap: var(--space-6); align-items: center; margin-bottom: var(--space-8); background: var(--color-sand); border-radius: var(--radius-lg); overflow: hidden; }
+    @media(max-width:900px) { .journal-featured { grid-template-columns: 1fr; } }
+    .journal-featured-img { aspect-ratio: 16/10; }
+    .journal-featured-img img { width: 100%; height: 100%; object-fit: cover; }
+    .journal-featured-content { padding: var(--space-6); }
+    .journal-featured-content .journal-title { font-size: clamp(28px, 4vw, 40px); margin-bottom: var(--space-3); }
+  </style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div id="live-region" aria-live="polite" class="sr-only"></div>
+<div id="toast-container"></div>
+<div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+<!-- Header -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo"><span class="logo-wordmark">Handmade Blossoms</span></a>
+    <nav class="header-nav">
+      <a href="shop.html" class="nav-link">Shop</a>
+      <a href="shop.html?occasion=Anniversary" class="nav-link">Occasions</a>
+      <a href="about.html" class="nav-link">Our Craft</a>
+      <a href="journal.html" class="nav-link active">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn search-open-btn" aria-label="Search"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge" data-wish-count>0</span></a>
+      <button class="header-icon-btn cart-open-btn" aria-label="Cart"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge" data-cart-count>0</span></button>
+      <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Menus & Overlays (omitted for brevity, handled by shared JS) -->
+<div id="mobile-menu"><div class="mobile-menu-panel" role="dialog"><div class="mobile-menu-header"><a href="index.html" class="logo-wordmark">Handmade Blossoms</a><button class="mobile-menu-close btn-icon" aria-label="Close"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><nav class="mobile-nav"><div class="mobile-nav-item"><a href="shop.html" class="mobile-nav-link">Shop All</a></div><div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">Our Craft</a></div><div class="mobile-nav-item"><a href="journal.html" class="mobile-nav-link active">Journal</a></div></nav></div></div>
+<div id="search-overlay" role="dialog" aria-hidden="true"><div class="search-overlay-inner"><div class="search-overlay-header"><div class="search-input-wrap"><input class="search-overlay-input" type="search" placeholder="Search..."></div><button class="search-close-btn btn-icon">X</button></div></div></div>
+<div id="cart-drawer" role="dialog" aria-modal="true"><div class="cart-drawer-panel"><div class="cart-drawer-header"><div class="cart-drawer-title">Cart</div><button class="cart-close-btn btn-icon">X</button></div><div class="cart-items"></div><div class="cart-drawer-footer hidden"><a href="checkout.html" class="btn btn-primary btn-full">Checkout</a></div></div></div>
+
+<main id="main-content">
+  <div class="page-header">
+    <div class="container">
+      <h1>Journal</h1>
+      <p style="color:var(--color-taupe)">Stories from the studio, care guides, and deep dives into our craft.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Featured post -->
+    <article class="journal-featured reveal">
+      <div class="journal-featured-img">
+        <a href="#"><img src="images/craft_hands.png" alt="Artisan shaping a petal"></a>
+      </div>
+      <div class="journal-featured-content">
+        <div class="journal-meta" style="margin-bottom:var(--space-3)">
+          <span class="category text-primary">Behind the Scenes</span>
+          <span>·</span>
+          <span class="date">Oct 12, 2025</span>
+        </div>
+        <h2 class="journal-title"><a href="#">The 65 Petals of a Standard Peony: A Breakdown</a></h2>
+        <p class="journal-excerpt" style="font-size:16px;margin-bottom:var(--space-4)">Why does one flower take four hours to make? We break down the exact process of cutting, shaping, and assembling our bestselling blush peony, petal by microscopic petal.</p>
+        <a href="#" class="btn btn-secondary">Read Article</a>
+      </div>
+    </article>
+
+    <!-- Grid -->
+    <div class="journal-grid">
+      <article class="journal-card reveal">
+        <a href="#" class="journal-card-img-wrap"><img src="images/ugc_lifestyle1.png" alt="Flowers in living room"></a>
+        <div class="journal-meta">
+          <span class="category text-primary">Styling</span>
+          <span>·</span>
+          <span class="date">Sep 28, 2025</span>
+        </div>
+        <h3 class="journal-title"><a href="#">How to Style Paper Flowers in a Modern Home</a></h3>
+        <p class="journal-excerpt">Tips from interior designers on placing everlasting blooms so they look organic, effortless, and perfectly integrated into your space.</p>
+      </article>
+      <article class="journal-card reveal reveal-delay-1">
+        <a href="#" class="journal-card-img-wrap"><img src="images/occasion_wedding.png" alt="Wedding centerpieces"></a>
+        <div class="journal-meta">
+          <span class="category text-primary">Weddings</span>
+          <span>·</span>
+          <span class="date">Sep 05, 2025</span>
+        </div>
+        <h3 class="journal-title"><a href="#">Why Brides are Choosing Everlasting Centrepieces</a></h3>
+        <p class="journal-excerpt">The zero-waste wedding trend is here to stay. Discover how our bespoke table arrangements serve as both decor and guest favours.</p>
+      </article>
+      <article class="journal-card reveal reveal-delay-2">
+        <a href="#" class="journal-card-img-wrap"><img src="images/occasion_sympathy.png" alt="Sympathy bouquet"></a>
+        <div class="journal-meta">
+          <span class="category text-primary">Care Guide</span>
+          <span>·</span>
+          <span class="date">Aug 14, 2025</span>
+        </div>
+        <h3 class="journal-title"><a href="#">The Complete Care Guide for Archival Crepe Paper</a></h3>
+        <p class="journal-excerpt">From dusting techniques to the best placement for avoiding UV damage (even with our protective varnish), here is how to make your bloom last decades.</p>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div class="footer-trust-line"><span>Handcrafted in India</span><span class="dot"></span><span>Made to Order</span></div>
+      <p class="footer-copyright">© 2025 Handmade Blossoms. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/header.js"></script>
+<script src="js/cart-drawer.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>
